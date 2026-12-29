@@ -65,3 +65,61 @@ Day 12 adds atomic Redis quotas, bounded request bodies, explicit credentialed C
 Day 13 adds real local HTTP/WebSocket multi-account journeys, competing assignments, receipt-worker/SMTP delivery, private payment/review/wallet checks and two React booking-recovery tests. It also fixes the estimate-specific Redis quota to cover the actual GET endpoint. All 268 backend tests, 11 React checks, the build and dependency/schema checks passed; the schema remains `0009_query_indexes`. Implementation commit `97a992e` is pushed and verified against GitHub. Manual UI and actual Stripe-provider checks remain pending.
 
 Day 14 adds Dockerfiles, separate local Compose services, safe configuration generation and a container smoke script. Runtime/online verification status is recorded in [the progress log](docs/PROGRESS.md). No public hosting destination is configured.
+
+## Application Screenshots
+
+Screenshots captured from the locally running application, showing authentication and the driver and rider workspaces. These views include empty histories and disabled test top-ups where setup is still pending.
+
+### Authentication
+
+The sign-in form and account registration form, including the rider/driver role selector.
+
+![Login form](docs/screenshots/login.png)
+
+![Registration form](docs/screenshots/register.png)
+
+### Driver Dashboard
+
+The driver workspace with vehicle setup, offline availability status and the nearby-request panel.
+
+![Driver dashboard](docs/screenshots/driver-dashboard.png)
+
+### Driver Account and Profile
+
+The driver account menu and profile form for display name, optional phone number and profile picture URL.
+
+![Driver account menu](docs/screenshots/driver-account-menu.png)
+
+![Driver profile](docs/screenshots/driver-profile.png)
+
+### Driver Ride History
+
+The driver's history view, shown with no past trips or ratings and email delivery awaiting setup.
+
+![Driver ride history](docs/screenshots/driver-ride-history.png)
+
+### Rider Booking
+
+The rider booking form with pickup/destination coordinates, fare-estimate controls and the journey map.
+
+![Rider booking](docs/screenshots/rider-booking.png)
+
+### Rider Wallet
+
+The test-wallet view shows a zero balance and top-up controls disabled while Stripe configuration is pending.
+
+![Rider wallet](docs/screenshots/rider-wallet.png)
+
+### Rider Account and Profile
+
+The rider account menu with profile, trips and wallet shortcuts, followed by the account profile form.
+
+![Rider account menu](docs/screenshots/rider-account-menu.png)
+
+![Rider profile](docs/screenshots/rider-profile.png)
+
+### Rider Ride History
+
+The rider's history view, shown with no past trips or ratings and email delivery awaiting setup.
+
+![Rider ride history](docs/screenshots/rider-ride-history.png)
